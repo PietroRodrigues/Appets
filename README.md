@@ -8,15 +8,35 @@ Aplicativo mobile desenvolvido em **Flutter e Dart** para conectar pessoas inter
 
 ## Demonstração
 
-<!-- MÍDIA: inserir aqui uma captura da tela inicial/feed em docs/media/appets-home.png. -->
-<!-- ![Tela inicial do APPets](docs/media/appets-home.png) -->
-<!-- MÍDIA: inserir aqui um GIF ou vídeo curto em docs/media/appets-demo.gif, mostrando navegação pelo feed, filtros, detalhes do pet e publicação de um anúncio. -->
-<!-- ![Demonstração do APPets](docs/media/appets-demo.gif) -->
-<!-- MÍDIA: inserir capturas adicionais em docs/media/ para Login/Cadastro, Detalhes do Pet e Perfil, se forem úteis para avaliar os fluxos. -->
-<!-- ![Tela de login do APPets](docs/media/appets-login.png) -->
-<!-- ![Tela de cadastro do APPets](docs/media/appets-cadastro.png) -->
-<!-- ![Detalhes do pet no APPets](docs/media/appets-detalhes-pet.png) -->
-<!-- ![Perfil do APPets](docs/media/appets-perfil.png) -->
+<!-- MÍDIA:
+- inserir aqui um GIF ou vídeo curto em docs/media/appets-demo.gif, mostrando navegação pelo feed, filtros, detalhes do pet e publicação de um anúncio.
+Depois de enviar os arquivos para docs/media/, remova somente os delimitadores HTML que envolvem a galeria abaixo para exibi-la.
+-->
+<!--
+<p align="center">
+  <img src="docs/media/appets-demo.gif" alt="Demonstração do APPets" width="78%">
+</p>
+-->
+
+### Capturas de tela
+
+<!-- MÍDIA:
+- inserir aqui uma captura da tela inicial/feed em docs/media/appets-home.png.
+- inserir capturas adicionais em docs/media/ para Login/Cadastro, Detalhes do Pet e Perfil, se forem úteis para avaliar os fluxos.
+Depois de enviar os arquivos para docs/media/, remova somente os delimitadores HTML que envolvem a galeria abaixo para exibi-la.
+-->
+<!--
+<p align="center">
+  <img src="docs/media/appets-home.png" alt="Tela inicial do APPets" width="31%">
+  <img src="docs/media/appets-login.png" alt="Tela de login do APPets" width="31%">
+  <img src="docs/media/appets-cadastro.png" alt="Tela de cadastro do APPets" width="31%">
+</p>
+
+<p align="center">
+  <img src="docs/media/appets-detalhes-pet.png" alt="Detalhes do pet no APPets" width="46%">
+  <img src="docs/media/appets-perfil.png" alt="Perfil do APPets" width="46%">
+</p>
+-->
 
 ## Funcionalidades
 
