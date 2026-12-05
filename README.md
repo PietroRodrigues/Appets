@@ -13,6 +13,10 @@ Aplicativo mobile desenvolvido em **Flutter e Dart** para conectar pessoas inter
 <!-- MÍDIA: inserir aqui um GIF ou vídeo curto em docs/media/appets-demo.gif, mostrando navegação pelo feed, filtros, detalhes do pet e publicação de um anúncio. -->
 <!-- ![Demonstração do APPets](docs/media/appets-demo.gif) -->
 <!-- MÍDIA: inserir capturas adicionais em docs/media/ para Login/Cadastro, Detalhes do Pet e Perfil, se forem úteis para avaliar os fluxos. -->
+<!-- ![Tela de login do APPets](docs/media/appets-login.png) -->
+<!-- ![Tela de cadastro do APPets](docs/media/appets-cadastro.png) -->
+<!-- ![Detalhes do pet no APPets](docs/media/appets-detalhes-pet.png) -->
+<!-- ![Perfil do APPets](docs/media/appets-perfil.png) -->
 
 ## Funcionalidades
 
