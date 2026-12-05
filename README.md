@@ -144,7 +144,3 @@ Principais aprendizados técnicos:
 - Manter documentação e regras sincronizadas com a evolução do modelo de dados.
 - Ampliar a cobertura de testes para fluxos integrados e cenários de falha.
 - Registrar demonstrações visuais dos principais fluxos do aplicativo.
-
-## Licença
-
-Consulte as informações de distribuição e os termos aplicáveis na página do aplicativo e nos arquivos do projeto.
