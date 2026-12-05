@@ -14,7 +14,7 @@ Depois de enviar os arquivos para docs/media/, remova somente os delimitadores H
 -->
 <!--
 <p align="center">
-  <img src="docs/media/appets-demo.gif" alt="Demonstração do APPets" width="78%">
+  <img src="docs/media/appets-demo.gif" alt="Demonstração do APPets" width="680">
 </p>
 -->
 
@@ -27,14 +27,14 @@ Depois de enviar os arquivos para docs/media/, remova somente os delimitadores H
 -->
 <!--
 <p align="center">
-  <img src="docs/media/appets-home.png" alt="Tela inicial do APPets" width="31%">
-  <img src="docs/media/appets-login.png" alt="Tela de login do APPets" width="31%">
-  <img src="docs/media/appets-cadastro.png" alt="Tela de cadastro do APPets" width="31%">
+  <img src="docs/media/appets-home.png" alt="Tela inicial do APPets" width="220">
+  <img src="docs/media/appets-login.png" alt="Tela de login do APPets" width="220">
+  <img src="docs/media/appets-cadastro.png" alt="Tela de cadastro do APPets" width="220">
 </p>
 
 <p align="center">
-  <img src="docs/media/appets-detalhes-pet.png" alt="Detalhes do pet no APPets" width="46%">
-  <img src="docs/media/appets-perfil.png" alt="Perfil do APPets" width="46%">
+  <img src="docs/media/appets-detalhes-pet.png" alt="Detalhes do pet no APPets" width="340">
+  <img src="docs/media/appets-perfil.png" alt="Perfil do APPets" width="340">
 </p>
 -->
 
