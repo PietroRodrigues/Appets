@@ -4,6 +4,22 @@ Aplicativo mobile desenvolvido em **Flutter** para conectar pessoas interessadas
 
 O APPets reúne publicações de animais em um único lugar, permitindo explorar anúncios, pesquisar por pets, aplicar filtros, salvar favoritos e entrar em contato com os responsáveis.
 
+## Instalação
+
+O APPets está disponível para instalação na Google Play:
+
+[Baixar APPets na Google Play](https://play.google.com/store/apps/details?id=com.pietrorodriguesdev.appets)
+
+## Telas
+
+As telas principais do aplicativo incluem:
+
+- **Início** — feed de animais disponíveis para adoção ou divulgação.
+- **Filtros** — seleção de critérios para refinar a busca.
+- **Detalhes do pet** — informações completas e opção de contato com o responsável.
+
+<img width="2248" height="1640" alt="Image" src="https://github.com/user-attachments/assets/d7b5b5a0-665c-46a1-928a-d922792f8af1" />
+
 ## Objetivo
 
 Centralizar anúncios de adoção e de animais perdidos em uma plataforma simples e acessível, facilitando a descoberta de pets e o contato entre quem publica e quem procura.
@@ -38,17 +54,6 @@ Centralizar anúncios de adoção e de animais perdidos em uma plataforma simple
 | **share_plus** | Compartilhamento de anúncios |
 | **Poppins** | Tipografia da interface |
 
-## Tela
-
-As telas principais do aplicativo incluem:
-
-- **Início** — feed de animais disponíveis para adoção ou divulgação.
-- **Filtros** — seleção de critérios para refinar a busca.
-- **Detalhes do pet** — informações completas e opção de contato com o responsável.
-
-<img width="2248" height="1640" alt="Image" src="https://github.com/user-attachments/assets/d7b5b5a0-665c-46a1-928a-d922792f8af1" />
-
-
 ## Estrutura do projeto
 
 O código está organizado em camadas para separar configuração, modelos de dados, telas e componentes reutilizáveis.
@@ -62,7 +67,3 @@ lib/
 ├── app.dart    # Configuração principal do aplicativo
 └── main.dart   # Ponto de entrada
 ```
-
-### Instalação
-
-Google Play: https://play.google.com/store/apps/details?id=com.pietrorodriguesdev.appets
